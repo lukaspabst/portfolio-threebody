@@ -1,6 +1,8 @@
 # Changelog
 
-## 2026-11-12 00:38
+## 2026-11-12 02:35
+- Upgrade `@zen-ui-capri/system` to `1.2.3`, remove unused `lucide-react`, and enforce `^~ /assets/` cache precedence in Nginx
+- Split Three.js shaders, three-body physics, imprint modal, and project data into focused modules with a WebGL error boundary and `docs/000-Index.md`
 - Clarify cookie-free Cloudflare Web Analytics disclosure in the EN and DE privacy notice
 
 ## 2026-11-11 00:12

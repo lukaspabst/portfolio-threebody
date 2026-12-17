@@ -14,3 +14,8 @@ export {
   default as ZenCosmosCanvas,
   type ZenCosmosCanvasProps,
 } from './ZenCosmosCanvas';
+
+export {
+  CosmosErrorBoundary,
+  type CosmosErrorBoundaryProps,
+} from './CosmosErrorBoundary';
